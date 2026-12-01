@@ -29,7 +29,7 @@ public class Main {
         BookSummaryCalculator calculator = new BookSummaryCalculator();
         SummaryWriter writer = new SummaryWriter();
 
-        try (InputStream input = resolveInputStream(args)) {
+        try (InputStream input = createInputStream(args)) {
             List<Book> books = loader.load(input);
             Map<String, Integer> summary = calculator.summarizeByCategory(books);
 
@@ -41,7 +41,7 @@ public class Main {
         }
     }
 
-    private static InputStream resolveInputStream(String[] args) throws IOException {
+    private static InputStream createInputStream(String[] args) throws IOException {
         if (args != null && args.length > 0 && args[0] != null && !args[0].isBlank()) {
             String modeOrPath = args[0].trim();
             if ("--memory".equalsIgnoreCase(modeOrPath)) {
