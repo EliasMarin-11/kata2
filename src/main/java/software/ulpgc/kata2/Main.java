@@ -23,7 +23,7 @@ public class Main {
                 return;
             }
             List<Book> books = loader.load(input);
-            Map<String, Integer> summary = calculator.countByCategory(books);
+            Map<String, Integer> summary = calculator.summarizeByCategory(books);
             writer.writeCounts(summary, System.out);
         } catch (IOException | IllegalArgumentException e) {
             System.err.println("Error processing input/output: " + e.getMessage());

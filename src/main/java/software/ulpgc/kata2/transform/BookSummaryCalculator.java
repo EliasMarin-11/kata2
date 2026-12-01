@@ -8,7 +8,7 @@ import java.util.Map;
 import java.util.TreeMap;
 
 public class BookSummaryCalculator {
-    public Map<String, Integer> countByCategory(List<Book> books) {
+    public Map<String, Integer> summarizeByCategory(List<Book> books) {
         if (books == null) {
             throw new IllegalArgumentException("Books list must not be null");
         }
