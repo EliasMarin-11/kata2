@@ -72,4 +72,4 @@ java -cp target/classes software.ulpgc.kata2.Main --memory
 
 - **Pruebas realizadas:** compilación limpia con `mvn clean compile`, ejecución por defecto sobre `/books.csv` (`Software: 2`, `Data: 2`), ejecución con `--memory` sobre `ByteArrayInputStream` (`Software: 2`, `Data: 1`), comprobación de error controlado ante ruta inexistente (`ruta-inexistente.csv`) y validación de páginas inválidas (`<= 0`) durante la depuración.
 - **Auditoría del repositorio:** revisión del historial de commits, comprobación de ausencia de artefactos compilados, rutas personales absolutas o credenciales, y prueba de compilación/ejecución en clonado limpio.
-- **Vídeo explicativo:** Pendiente de enlace (en preparación — duración máxima: 7 minutos).
+- **Vídeo explicativo:** https://drive.google.com/file/d/1wr-P7_xeNTGJqhOTIOb9tvC0TYhO5cP2/view?usp=drive_link.
